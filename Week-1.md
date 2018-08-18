@@ -23,7 +23,7 @@
 	* Complete the 7 Dimensions of Catholic Christianity Chart
 	* Share your section
 
-
+## Homework
 * Week 1 NOW 
 	* Write your Week 1 Now on your NOW Portfolio template found [here]((https://my.mitty.com/mod/url/view.php?id=301612))
 		* When you are done, copy and past the text into the myMitty online text called Week 1 NOW Submission. 
