@@ -4,3 +4,4 @@
 * [[Week 3]]
 
 # Resources
+* [[Introduction to NOW]]
