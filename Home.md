@@ -5,3 +5,4 @@
 
 # Resources
 * [[Introduction to NOW]]
+* [[Nostra Aetate]]
